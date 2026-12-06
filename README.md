@@ -225,7 +225,6 @@ time debugging your executables.
 
 |   Requirement         | Release Version  | Description
 |-----------------------|------------------|---------------
-| [MulleObjC](https://github.com/mulle-objc/MulleObjC) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/mulle-objc/MulleObjC.svg) [![Build Status](https://github.com/mulle-objc/MulleObjC/workflows/CI/badge.svg?branch=release)](https://github.com/mulle-objc/MulleObjC/actions/workflows/mulle-sde-ci.yml) | 💎 A collection of Objective-C root classes for mulle-objc
 | [mulle-objc-compat](https://github.com/mulle-objc/mulle-objc-compat) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/mulle-objc/mulle-objc-compat.svg) [![Build Status](https://github.com/mulle-objc/mulle-objc-compat/workflows/CI/badge.svg?branch=release)](https://github.com/mulle-objc/mulle-objc-compat/actions/workflows/mulle-sde-ci.yml) | 🍏 Compatibility layer with Apple Objective-C runtime functions
 
 ### You are here
@@ -234,7 +233,7 @@ time debugging your executables.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add objc-compat to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add objc-compat to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/objc-compat
@@ -242,7 +241,7 @@ mulle-sde add github:MulleFoundation/objc-compat
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install objc-compat and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install objc-compat and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -255,7 +254,6 @@ Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [MulleObjC](https://github.com/mulle-objc/MulleObjC)             | 💎 A collection of Objective-C root classes for mulle-objc
 | [mulle-objc-compat](https://github.com/mulle-objc/mulle-objc-compat)             | 🍏 Compatibility layer with Apple Objective-C runtime functions
 
 Download the latest [tar](https://github.com/MulleFoundation/objc-compat/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleFoundation/objc-compat/archive/refs/tags/latest.zip) archive and unpack it.
