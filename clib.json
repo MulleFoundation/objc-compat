@@ -27,7 +27,6 @@
       "src/_objc-compat-include.h"
    ],
    "dependencies" : {
-      "mulle-objc/MulleObjC": "*",
       "mulle-objc/mulle-objc-compat": "*"
    }
 }
