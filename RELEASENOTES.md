@@ -1,3 +1,17 @@
+### 0.21.5
+
+
+
+
+
+
+* objc-compat no longer lists MulleObjC as a requirement
+* Fix the mulle-sde link in the README to point to https://mulle-sde.github.io/
+
+
+
+* CreateDepsIncObjC.cmake now checks `MULLE_REFLECT` before creating the ObjC deps include, avoiding spurious dependency header generation during non-reflect builds
+
 ### 0.21.4
 
 
